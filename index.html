@@ -1,1296 +1,444 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-	<meta name="generator" content="Hugo 0.67.0" /><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="X-UA-Compatible" content="ie=edge">
-<link rel="icon" href=/fav.png type="image/gif">
-
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload"
-      as="style"
-      href="https://fonts.googleapis.com/css2?family=Alata&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
->
-<link rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Alata&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
-      media="print" onload="this.media='all'" />
-<noscript>
-  <link
-          href="https://fonts.googleapis.com/css2?family=Alata&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
-          rel="stylesheet">
-</noscript>
-
-
-<link rel="stylesheet" href="/css/font.css" media="all">
-
-
-
-<script type="application/javascript">
-var doNotTrack = false;
-if (!doNotTrack) {
-	window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
-	ga('create', 'G-DWJJVE27WD', 'auto');
-	
-	ga('send', 'pageview');
-}
-</script>
-<script async src='https://www.google-analytics.com/analytics.js'></script>
-
-<meta property="og:title" content="Ming Cheng Personal Profile" />
-<meta property="og:description" content="Text about my cool site" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://mingcheng991129.github.io/" />
-<meta property="og:site_name" content="Ming Cheng" />
-
-<meta name="twitter:card" content="summary"/>
-<meta name="twitter:title" content="Ming Cheng Personal Profile"/>
-<meta name="twitter:description" content="Text about my cool site"/>
-
-
-<link rel="stylesheet" href="/bootstrap-5/css/bootstrap.min.css" media="all"><link rel="stylesheet" href="/css/header.css" media="all">
-<link rel="stylesheet" href="/css/footer.css" media="all">
-
-
-<link rel="stylesheet" href="/css/theme.css" media="all">
-
-
-
-
-<style>
-    :root {
-        --text-color: #343a40;
-        --text-secondary-color: #6c757d;
-        --background-color: #eaedf0;
-        --secondary-background-color: #64ffda1a;
-        --primary-color: #007bff;
-        --secondary-color: #f8f9fa;
-
-         
-        --text-color-dark: #e4e6eb;
-        --text-secondary-color-dark: #b0b3b8;
-        --background-color-dark: #18191a;
-        --secondary-background-color-dark: #212529;
-        --primary-color-dark: #ffffff;
-        --secondary-color-dark: #212529;
-    }
-    body {
-        font-size: 1rem;
-        font-weight: 400;
-        line-height: 1.5;
-        text-align: left;
-    }
-</style>
-
-<meta name="description" content=Text&#32;about&#32;my&#32;cool&#32;site>
-<link rel="stylesheet" href="/css/index.css" media="all">
-<link rel="stylesheet" href="/css/projects.css" media="all">
-
-
-<script defer src="/fontawesome-5/all-5.15.4.js"></script>
-
-  <title>
-Ming Cheng Personal Profile
-
-  </title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ming Cheng — Software Engineer at Google</title>
+  <meta name="description" content="Ming Cheng is a software engineer at Google in Seattle. Explore his work in backend development, computer networks and machine learning.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ming Cheng — Software Engineer at Google">
+  <meta property="og:description" content="Backend development, computer networks and research in multimodal learning. Based in Seattle.">
+  <meta property="og:image" content="https://mingcheng991129.github.io/assets/seattle.webp">
+  <meta property="og:url" content="https://mingcheng991129.github.io/">
+  <link rel="canonical" href="https://mingcheng991129.github.io/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      if (localStorage.getItem('ming-mode') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <script src="main.js" defer></script>
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Person","name":"Ming Cheng","url":"https://mingcheng991129.github.io/","jobTitle":"Software Engineer","worksFor":{"@type":"Organization","name":"Google"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Dartmouth College"},{"@type":"CollegeOrUniversity","name":"Shanghai Jiao Tong University"}],"sameAs":["https://www.linkedin.com/in/mingcheng1129/"]}
+  </script>
 </head>
-
-<body class="light" onload="loading()">
-  
-  
-<script>
-    if (localStorage.getItem("pref-theme") === "dark") {
-        document.body.classList.add('dark');
-    } else if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.body.classList.add('dark');
-    }
-
-</script>
-
-
-
-<header>
-    <nav class="pt-3 navbar navbar-expand-lg animate">
-        <div class="container-fluid mx-xs-2 mx-sm-5 mx-md-5 mx-lg-5">
-            
-            <a class="navbar-brand primary-font text-wrap" href="/">
-                
-                Ming Cheng
-                
-            </a>
-
-            
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
-                aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
-                <svg aria-hidden="true" height="24" viewBox="0 0 16 16" version="1.1" width="24" data-view-component="true">
-                    <path fill-rule="evenodd" d="M1 2.75A.75.75 0 011.75 2h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 2.75zm0 5A.75.75 0 011.75 7h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 7.75zM1.75 12a.75.75 0 100 1.5h12.5a.75.75 0 100-1.5H1.75z"></path>
-                </svg>
-            </button>
-
-            
-            <div class="collapse navbar-collapse text-wrap primary-font" id="navbarContent">
-                <ul class="navbar-nav ms-auto text-center">
-                    
-                    <li class="nav-item navbar-text">
-                        <a class="nav-link" href="/#about" aria-label="about">About</a>
-                    </li>
-                    
-
-                    
-                    <li class="nav-item navbar-text">
-                        <a class="nav-link" href="/#education"
-                            aria-label="education">Education</a>
-                    </li>
-                    
-
-                    
-                    <li class="nav-item navbar-text">
-                        <a class="nav-link" href="/#workexperiencewide"
-                            aria-label="workexperiencewide">Work Experience</a>
-                    </li>
-                    
-
-                    
-
-                    
-                    <li class="nav-item navbar-text">
-                        <a class="nav-link" href="/#projectwide"
-                            aria-label="projectwide">Publications</a>
-                    </li>
-                    
-
-                    
-                    <li class="nav-item navbar-text">
-                        <a class="nav-link" href="/#projects"
-                            aria-label="projectwide">Projects</a>
-                    </li>
-                    
-
-                    
-                    <li class="nav-item navbar-text">
-                        <a class="nav-link" href="/#achievements"
-                            aria-label="achievements">Honors & Awards</a>
-                    </li>
-                    
-
-                    
-                    <li class="nav-item navbar-text">
-                        <a class="nav-link" href="/#contact"
-                            aria-label="contact">Contact</a>
-                    </li>
-                    
-
-                    
-                    
-                </ul>
-
-                
-                
-                <div class="text-center">
-                    <button id="theme-toggle">
-                        <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                        </svg>
-                        <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="5"></circle>
-                            <line x1="12" y1="1" x2="12" y2="3"></line>
-                            <line x1="12" y1="21" x2="12" y2="23"></line>
-                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                            <line x1="1" y1="12" x2="3" y2="12"></line>
-                            <line x1="21" y1="12" x2="23" y2="12"></line>
-                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                        </svg>
-                    </button>
-                </div>
-            
-                
-            </div>
-        </div>
-    </nav>
-</header>
-<div id="content">
-<section id="hero" class="py-5 align-middle">
-    <div class="container px-3 px-sm-5 px-md-5 px-lg-5 pt-lg-3">
-        <div class="row">
-            <div class="col-sm-12 col-md-12 col-lg-8 content animate" id="primary-font">
-                <span class="subtitle">
-                    
-                </span>
-                <h2>
-                    Hi, I&#39;m Ming Cheng.
-                </h2>
-                <h3>
-                    
-                </h3>
-                <p class="hero-content">
-                    <p>I love designing, developing, and creating things with my code.</p>
-<p>Student. Software engineer. Lifelong learner.</p>
-<p>&ldquo;Put a ding in the universe.&rdquo; <em>—— Steve Jobs</em></p>
-
-                </p>
-                <div class="row">
-                    <div class="col-auto h-100">
-                        
-                    </div>
-                    <div class="col-auto px-0 h-100"><span id="loading-icons" style="display: none;">
-    
-    <span class="px-1">
-        <a href="mailto:mcheng991129@gmail.com" target="_blank" class="btn social-icon">
-            <img src="/images/email.png">
-        </a>
-    </span>
-    
-    
-    
-    <span class="px-1">
-        <a href="https://www.linkedin.com/in/mingcheng1129/" target="_blank" class="btn social-icon">
-            <i class="fab fa-linkedin"></i>
-        </a>
-    </span>
-    
-    <span class="px-1">
-        <a href="https://github.com/MingCheng991129" target="_blank" class="btn social-icon">
-            <i class="fab fa-github"></i>
-        </a>
-    </span>
-    
-    <span class="px-1">
-        <a href="https://www.instagram.com/leo_cheng1129/" target="_blank" class="btn social-icon">
-            <i class="fab fa-instagram"></i>
-        </a>
-    </span>
-    
-</span></div>
-                </div>
-            </div>
-            <div class="col-sm-12 col-md-12 col-lg-4">
-                <div class="row justify-content-center">
-                    <div class="col-sm-12 col-md-9 pt-5 image animate px-5 px-md-5 px-lg-0 text-center">
-                        <img src="/images/myphoto.jpg" 
-                            class="img-thumbnail mx-auto" 
-                            alt=""
-                        >
-                    </div>
-                </div>
-            </div>
-        </div>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="sprites" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.9-8 12-8 12S4 15.9 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.3" y="4.5" width="19.4" height="15" rx="3"/><path d="m3 6.4 7.7 5.7a2.2 2.2 0 0 0 2.6 0L21 6.4"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.43 1.5H3.55A2 2 0 0 0 1.5 3.48v17.04c0 1.1.91 1.98 2.05 1.98h16.88a2 2 0 0 0 2.07-1.98V3.48a2 2 0 0 0-2.07-1.98ZM7.73 19.4H4.6V9.36h3.13ZM6.17 7.98a1.82 1.82 0 1 1 0-3.64 1.82 1.82 0 0 1 0 3.64ZM19.4 19.4h-3.13v-4.89c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58v4.98H9.64V9.36h3v1.37h.04a3.3 3.3 0 0 1 2.97-1.63c3.18 0 3.76 2.1 3.76 4.83Z"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14.1a9.1 9.1 0 0 1-11-11A9.2 9.2 0 1 0 20.8 14.1Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1.8v2M12 20.2v2M1.8 12h2M20.2 12h2M4.8 4.8l1.4 1.4M17.8 17.8l1.4 1.4M4.8 19.2l1.4-1.4M17.8 6.2l1.4-1.4"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 4V3.5A1.5 1.5 0 0 0 13.5 2H4a2 2 0 0 0-2 2v9.5A1.5 1.5 0 0 0 3.5 15H4"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="paper" viewBox="0 0 24 24"><path d="M13 2h-7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Zm0 0v7h7M8 13h8M8 17h6"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m3 7 9-4.5L21 7l-9 4.5L3 7Zm0 5 9 4.5 9-4.5M3 17l9 4.5 9-4.5"/></symbol>
+  </svg>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="signature" href="#about" aria-label="Ming Cheng, home">Ming Cheng</a>
+      <nav id="sections" aria-label="Main sections">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#research">Research</a>
+      </nav>
+      <div class="mast-actions">
+        <button type="button" id="theme" class="icon-button" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="icon day" aria-hidden="true"><use href="#moon"/></svg>
+          <svg class="icon night" aria-hidden="true"><use href="#sun"/></svg>
+        </button>
+        <button class="menu icon-button" aria-label="Open menu" aria-controls="sections" aria-expanded="false" type="button"><span></span><span></span></button>
+      </div>
     </div>
-    <div class="hero-bottom-svg d-md-block d-lg-block d-none">
-        <svg xmlns="http://www.w3.org/2000/svg" width="201" height="201" viewBox="0 0 201 201">
-            <g id="Group_1168" data-name="Group 1168" transform="translate(-384 -1392)">
-                <rect id="Rectangle_2206" data-name="Rectangle 2206" width="12" height="2" rx="1"
-                    transform="translate(391 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2271" data-name="Rectangle 2271" width="12" height="2" rx="1"
-                    transform="translate(391 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2238" data-name="Rectangle 2238" width="12" height="2" rx="1"
-                    transform="translate(391 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2278" data-name="Rectangle 2278" width="12" height="2" rx="1"
-                    transform="translate(391 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2222" data-name="Rectangle 2222" width="12" height="2" rx="1"
-                    transform="translate(391 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2272" data-name="Rectangle 2272" width="12" height="2" rx="1"
-                    transform="translate(391 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2241" data-name="Rectangle 2241" width="12" height="2" rx="1"
-                    transform="translate(391 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2288" data-name="Rectangle 2288" width="12" height="2" rx="1"
-                    transform="translate(391 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2214" data-name="Rectangle 2214" width="12" height="2" rx="1"
-                    transform="translate(499 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2289" data-name="Rectangle 2289" width="12" height="2" rx="1"
-                    transform="translate(499 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2256" data-name="Rectangle 2256" width="12" height="2" rx="1"
-                    transform="translate(499 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2290" data-name="Rectangle 2290" width="12" height="2" rx="1"
-                    transform="translate(499 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2231" data-name="Rectangle 2231" width="12" height="2" rx="1"
-                    transform="translate(499 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2291" data-name="Rectangle 2291" width="12" height="2" rx="1"
-                    transform="translate(499 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2257" data-name="Rectangle 2257" width="12" height="2" rx="1"
-                    transform="translate(499 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2292" data-name="Rectangle 2292" width="12" height="2" rx="1"
-                    transform="translate(499 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2210" data-name="Rectangle 2210" width="12" height="2" rx="1"
-                    transform="translate(445 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2279" data-name="Rectangle 2279" width="12" height="2" rx="1"
-                    transform="translate(445 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2248" data-name="Rectangle 2248" width="12" height="2" rx="1"
-                    transform="translate(445 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2280" data-name="Rectangle 2280" width="12" height="2" rx="1"
-                    transform="translate(445 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2226" data-name="Rectangle 2226" width="12" height="2" rx="1"
-                    transform="translate(445 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2281" data-name="Rectangle 2281" width="12" height="2" rx="1"
-                    transform="translate(445 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2249" data-name="Rectangle 2249" width="12" height="2" rx="1"
-                    transform="translate(445 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2293" data-name="Rectangle 2293" width="12" height="2" rx="1"
-                    transform="translate(445 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2219" data-name="Rectangle 2219" width="12" height="2" rx="1"
-                    transform="translate(553 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2310" data-name="Rectangle 2310" width="12" height="2" rx="1"
-                    transform="translate(553 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2262" data-name="Rectangle 2262" width="12" height="2" rx="1"
-                    transform="translate(553 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2311" data-name="Rectangle 2311" width="12" height="2" rx="1"
-                    transform="translate(553 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2232" data-name="Rectangle 2232" width="12" height="2" rx="1"
-                    transform="translate(553 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2312" data-name="Rectangle 2312" width="12" height="2" rx="1"
-                    transform="translate(553 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2263" data-name="Rectangle 2263" width="12" height="2" rx="1"
-                    transform="translate(553 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2313" data-name="Rectangle 2313" width="12" height="2" rx="1"
-                    transform="translate(553 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2209" data-name="Rectangle 2209" width="12" height="2" rx="1"
-                    transform="translate(418 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2273" data-name="Rectangle 2273" width="12" height="2" rx="1"
-                    transform="translate(418 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2242" data-name="Rectangle 2242" width="12" height="2" rx="1"
-                    transform="translate(418 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2282" data-name="Rectangle 2282" width="12" height="2" rx="1"
-                    transform="translate(418 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2223" data-name="Rectangle 2223" width="12" height="2" rx="1"
-                    transform="translate(418 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2274" data-name="Rectangle 2274" width="12" height="2" rx="1"
-                    transform="translate(418 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2243" data-name="Rectangle 2243" width="12" height="2" rx="1"
-                    transform="translate(418 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2294" data-name="Rectangle 2294" width="12" height="2" rx="1"
-                    transform="translate(418 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2217" data-name="Rectangle 2217" width="12" height="2" rx="1"
-                    transform="translate(526 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2314" data-name="Rectangle 2314" width="12" height="2" rx="1"
-                    transform="translate(526 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2258" data-name="Rectangle 2258" width="12" height="2" rx="1"
-                    transform="translate(526 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2315" data-name="Rectangle 2315" width="12" height="2" rx="1"
-                    transform="translate(526 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2233" data-name="Rectangle 2233" width="12" height="2" rx="1"
-                    transform="translate(526 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2316" data-name="Rectangle 2316" width="12" height="2" rx="1"
-                    transform="translate(526 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2259" data-name="Rectangle 2259" width="12" height="2" rx="1"
-                    transform="translate(526 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2317" data-name="Rectangle 2317" width="12" height="2" rx="1"
-                    transform="translate(526 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2211" data-name="Rectangle 2211" width="12" height="2" rx="1"
-                    transform="translate(472 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2295" data-name="Rectangle 2295" width="12" height="2" rx="1"
-                    transform="translate(472 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2250" data-name="Rectangle 2250" width="12" height="2" rx="1"
-                    transform="translate(472 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2296" data-name="Rectangle 2296" width="12" height="2" rx="1"
-                    transform="translate(472 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2227" data-name="Rectangle 2227" width="12" height="2" rx="1"
-                    transform="translate(472 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2297" data-name="Rectangle 2297" width="12" height="2" rx="1"
-                    transform="translate(472 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2251" data-name="Rectangle 2251" width="12" height="2" rx="1"
-                    transform="translate(472 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2298" data-name="Rectangle 2298" width="12" height="2" rx="1"
-                    transform="translate(472 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2221" data-name="Rectangle 2221" width="12" height="2" rx="1"
-                    transform="translate(580 1392) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2318" data-name="Rectangle 2318" width="12" height="2" rx="1"
-                    transform="translate(580 1500) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2264" data-name="Rectangle 2264" width="12" height="2" rx="1"
-                    transform="translate(580 1446) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2319" data-name="Rectangle 2319" width="12" height="2" rx="1"
-                    transform="translate(580 1554) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2236" data-name="Rectangle 2236" width="12" height="2" rx="1"
-                    transform="translate(580 1419) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2320" data-name="Rectangle 2320" width="12" height="2" rx="1"
-                    transform="translate(580 1527) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2265" data-name="Rectangle 2265" width="12" height="2" rx="1"
-                    transform="translate(580 1473) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2321" data-name="Rectangle 2321" width="12" height="2" rx="1"
-                    transform="translate(580 1581) rotate(90)" fill="#282f49" />
-                <rect id="Rectangle_2207" data-name="Rectangle 2207" width="12" height="2" rx="1"
-                    transform="translate(396 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2270" data-name="Rectangle 2270" width="12" height="2" rx="1"
-                    transform="translate(396 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2239" data-name="Rectangle 2239" width="12" height="2" rx="1"
-                    transform="translate(396 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2283" data-name="Rectangle 2283" width="12" height="2" rx="1"
-                    transform="translate(396 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2224" data-name="Rectangle 2224" width="12" height="2" rx="1"
-                    transform="translate(396 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2275" data-name="Rectangle 2275" width="12" height="2" rx="1"
-                    transform="translate(396 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2244" data-name="Rectangle 2244" width="12" height="2" rx="1"
-                    transform="translate(396 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2299" data-name="Rectangle 2299" width="12" height="2" rx="1"
-                    transform="translate(396 1588) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2215" data-name="Rectangle 2215" width="12" height="2" rx="1"
-                    transform="translate(504 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2300" data-name="Rectangle 2300" width="12" height="2" rx="1"
-                    transform="translate(504 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2252" data-name="Rectangle 2252" width="12" height="2" rx="1"
-                    transform="translate(504 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2301" data-name="Rectangle 2301" width="12" height="2" rx="1"
-                    transform="translate(504 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2228" data-name="Rectangle 2228" width="12" height="2" rx="1"
-                    transform="translate(504 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2302" data-name="Rectangle 2302" width="12" height="2" rx="1"
-                    transform="translate(504 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2253" data-name="Rectangle 2253" width="12" height="2" rx="1"
-                    transform="translate(504 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2303" data-name="Rectangle 2303" width="12" height="2" rx="1"
-                    transform="translate(504 1588) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2212" data-name="Rectangle 2212" width="12" height="2" rx="1"
-                    transform="translate(450 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2284" data-name="Rectangle 2284" width="12" height="2" rx="1"
-                    transform="translate(450 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2245" data-name="Rectangle 2245" width="12" height="2" rx="1"
-                    transform="translate(450 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2285" data-name="Rectangle 2285" width="12" height="2" rx="1"
-                    transform="translate(450 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2229" data-name="Rectangle 2229" width="12" height="2" rx="1"
-                    transform="translate(450 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2286" data-name="Rectangle 2286" width="12" height="2" rx="1"
-                    transform="translate(450 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2246" data-name="Rectangle 2246" width="12" height="2" rx="1"
-                    transform="translate(450 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2304" data-name="Rectangle 2304" width="12" height="2" rx="1"
-                    transform="translate(450 1588) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2218" data-name="Rectangle 2218" width="12" height="2" rx="1"
-                    transform="translate(558 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2322" data-name="Rectangle 2322" width="12" height="2" rx="1"
-                    transform="translate(558 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2266" data-name="Rectangle 2266" width="12" height="2" rx="1"
-                    transform="translate(558 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2323" data-name="Rectangle 2323" width="12" height="2" rx="1"
-                    transform="translate(558 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2234" data-name="Rectangle 2234" width="12" height="2" rx="1"
-                    transform="translate(558 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2324" data-name="Rectangle 2324" width="12" height="2" rx="1"
-                    transform="translate(558 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2267" data-name="Rectangle 2267" width="12" height="2" rx="1"
-                    transform="translate(558 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2325" data-name="Rectangle 2325" width="12" height="2" rx="1"
-                    transform="translate(558 1588) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2208" data-name="Rectangle 2208" width="12" height="2" rx="1"
-                    transform="translate(423 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2276" data-name="Rectangle 2276" width="12" height="2" rx="1"
-                    transform="translate(423 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2240" data-name="Rectangle 2240" width="12" height="2" rx="1"
-                    transform="translate(423 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2287" data-name="Rectangle 2287" width="12" height="2" rx="1"
-                    transform="translate(423 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2225" data-name="Rectangle 2225" width="12" height="2" rx="1"
-                    transform="translate(423 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2277" data-name="Rectangle 2277" width="12" height="2" rx="1"
-                    transform="translate(423 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2247" data-name="Rectangle 2247" width="12" height="2" rx="1"
-                    transform="translate(423 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2305" data-name="Rectangle 2305" width="12" height="2" rx="1"
-                    transform="translate(423 1588) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2216" data-name="Rectangle 2216" width="12" height="2" rx="1"
-                    transform="translate(531 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2326" data-name="Rectangle 2326" width="12" height="2" rx="1"
-                    transform="translate(531 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2260" data-name="Rectangle 2260" width="12" height="2" rx="1"
-                    transform="translate(531 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2327" data-name="Rectangle 2327" width="12" height="2" rx="1"
-                    transform="translate(531 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2235" data-name="Rectangle 2235" width="12" height="2" rx="1"
-                    transform="translate(531 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2328" data-name="Rectangle 2328" width="12" height="2" rx="1"
-                    transform="translate(531 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2261" data-name="Rectangle 2261" width="12" height="2" rx="1"
-                    transform="translate(531 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2329" data-name="Rectangle 2329" width="12" height="2" rx="1"
-                    transform="translate(531 1588) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2213" data-name="Rectangle 2213" width="12" height="2" rx="1"
-                    transform="translate(477 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2306" data-name="Rectangle 2306" width="12" height="2" rx="1"
-                    transform="translate(477 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2254" data-name="Rectangle 2254" width="12" height="2" rx="1"
-                    transform="translate(477 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2307" data-name="Rectangle 2307" width="12" height="2" rx="1"
-                    transform="translate(477 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2230" data-name="Rectangle 2230" width="12" height="2" rx="1"
-                    transform="translate(477 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2308" data-name="Rectangle 2308" width="12" height="2" rx="1"
-                    transform="translate(477 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2255" data-name="Rectangle 2255" width="12" height="2" rx="1"
-                    transform="translate(477 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2309" data-name="Rectangle 2309" width="12" height="2" rx="1"
-                    transform="translate(477 1588) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2220" data-name="Rectangle 2220" width="12" height="2" rx="1"
-                    transform="translate(585 1399) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2330" data-name="Rectangle 2330" width="12" height="2" rx="1"
-                    transform="translate(585 1507) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2268" data-name="Rectangle 2268" width="12" height="2" rx="1"
-                    transform="translate(585 1453) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2331" data-name="Rectangle 2331" width="12" height="2" rx="1"
-                    transform="translate(585 1561) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2237" data-name="Rectangle 2237" width="12" height="2" rx="1"
-                    transform="translate(585 1426) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2332" data-name="Rectangle 2332" width="12" height="2" rx="1"
-                    transform="translate(585 1534) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2269" data-name="Rectangle 2269" width="12" height="2" rx="1"
-                    transform="translate(585 1480) rotate(-180)" fill="#282f49" />
-                <rect id="Rectangle_2333" data-name="Rectangle 2333" width="12" height="2" rx="1"
-                    transform="translate(585 1588) rotate(-180)" fill="#282f49" />
-            </g>
-        </svg>
-    </div>
-</section>
-
-<section id="about" class="py-0 py-sm-5">
-    <div class="container bg-transparent">
-        <h3 class="text-center bg-transparent">About Me</h3>
-        <div class="bg-transparent row justify-content-center px-3 py-5">
-            
-            <div class="col-sm-12 col-md-8 col-lg-4 mb-5 mb-sm-0 mb-md-5 mb-lg-0 d-none d-sm-none d-md-block">
-                <div class="image d-flex px-5">
-                    <img src="/images/myphoto.jpg" class="img-thumbnail mx-auto rounded-circle" alt="">
-                </div>
-            </div>
-            
-            <div class="col-sm-12 col-md-12 col-lg-8 content">
-                <p>I am currently a Master&rsquo;s student in Computer Science at <a href="https://web.cs.dartmouth.edu/">Dartmouth College</a> <img src="/images/dartmouth.jpeg" width = "30" height = "30" align=center />, NH, USA, and I&rsquo;m the <em><strong><ins>ONLY</ins></strong></em> student receiving <strong>the Highest-level Merit-based Scholarship</strong> ($141,000 in total, 95% of tuition fee is covered).</p>
-<p>I received my Bachelor&rsquo;s degree in Computer Engineering from <a href="https://english.seiee.sjtu.edu.cn/english/index.htm">Shanghai Jiao Tong University (SJTU)</a> <img src="/images/sjtu.jpeg" width = "30" height = "30" align=center />, Shanghai, China, and was selected into the <strong>Automation + AI Honor Program</strong>.
-During my undergraduate study at SJTU, I won the <strong>Excellence Scholarship</strong> for three years continuously in 2018, 2019, and 2020.</p>
-<p>I have extensive industrial experience working as a software engineer during my study.</p>
-<p><em>1. Software Engineer Intern @Cisco <img src="/images/cisco.jpeg" width = "30" height = "30" align=center />     (06/2023 - 09/2023, San Jose, CA, US)<br>
-2. Software Engineer @TP-Link <img src="/images/tplink.jpeg" width = "30" height = "30" align=center />      (07/2021 - 07/2022, Shenzhen, China)<br>
-3. Software Engineer Intern @SAP <img src="/images/sap.jpeg" width = "30" height = "30" align=center />     (11/2020 - 05/2021, Shanghai, China)<br>
-4. Software Engineer Intern @Amazon <img src="/images/amazon.jpeg" width = "30" height = "30" align=center />    (05/2020 - 11/2020, Shanghai, China)</em></p>
-<p>My interest lies in: Backend Development, Full-stack Development, Operating Systems, Computer Networks, Algorithms, Databases, Data Structures, Computer Vision, Artificial Intelligence, Robotics, etc.</p>
-<p>Superfan of <em>Stephen Curry</em>, one of the greatest basketball players, EVER. <em>#DubNation #GoldBlooded #WeBelieve</em></p>
-
-
-                
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="education" class="py-5">
-    <div class="container">
-        <h3 class="text-center">Education</h3>
-        <div class="row justify-content-center py-5">
-            
-            
-            <div class="col-12 p-0">
-                <div class="row row align-items-center justify-content-center m-1 mb-4">
-                    
-
-                    <div class="col-md-9">
-                        <div class="card">
-                            <div class="card-body">
-                                <div class="float-end">
-                                    <small>09/2022 - 03/2024 (Expected)</small>
-                                </div>
-                                <h5 class="card-title">Master of Science in Computer Science</h5>
-                                
-                                
-                                <a href="https://web.cs.dartmouth.edu/" target="_blank">
-                                    <h6>
-                                    Dartmouth College
-                                    </h6>
-                                </a>
-                                
-
-                                
-                                <div class="py-1 education-content">
-                                    <p>The <em><strong><ins>ONLY</ins></strong></em> student receiving <strong>the Highest-level Merit-based Scholarship</strong> ($141,000 in total, 95% of tuition fee is covered)</p>
-<p><strong>Activities:</strong></p>
-<ul>
-<li>Graduate Teaching Assistant for CS74 - Machine Learning</li>
-</ul>
-<p><strong>Selected Coursework Achievements:</strong></p>
-<ul>
-<li>Database Systems (100), Machine Learning (100), Randomized Algorithms (100), Computer Graphics (99), Video Understanding (99), Multi-robot Systems (97), Software Design and Implementation (A-)</li>
-</ul>
-
-                                </div>
-
-                                
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="col-12 p-0">
-                <div class="row row align-items-center justify-content-center m-1 mb-4">
-                    
-
-                    <div class="col-md-9">
-                        <div class="card">
-                            <div class="card-body">
-                                <div class="float-end">
-                                    <small>09/2017 - 06/2021</small>
-                                </div>
-                                <h5 class="card-title">Bachelor of Science in Computer Engineering</h5>
-                                
-                                
-                                <a href="https://english.seiee.sjtu.edu.cn/english/index.htm" target="_blank">
-                                    <h6>
-                                    Shanghai Jiao Tong University
-                                    </h6>
-                                </a>
-                                
-
-                                
-                                <div class="py-1">
-                                    GPA:
-                                    <i>
-                                        <small>87.7/100, Excellence Scholarship in 2018, 2019, and 2020</small>
-                                    </i> 
-                                </div>
-                                
-                                <div class="py-1 education-content">
-                                    <p>Selected into &ldquo;Automation + Artificial Intelligence&rdquo; Honor Program</p>
-<p><strong>Selected Coursework Achievements:</strong></p>
-<ul>
-<li>Computer Science Related:
-<ul>
-<li>Cloud Computing (94), Operating System (93), Computer Vision (93), C++ Programming (92), Industrial Internet (91), Data Structure (87, rank:6/205)</li>
-</ul>
-</li>
-<li>Artificial Intelligence Related:
-<ul>
-<li>Science and Technology Innovation (95), Mobile Robots (94), Artificial Intelligence (90)</li>
-</ul>
-</li>
-<li>Mathematics Related:
-<ul>
-<li>Linear Algebra (100), Probability and Statistics (92)</li>
-</ul>
-</li>
-</ul>
-<p><strong>Extracurricular Activities:</strong></p>
-<ul>
-<li>Vice-minister of Department of Science &amp; Technology of Student Union (12/2018 - 12/2019).</li>
-<li>Shanghai International Marathon Volunteer (11/2017, 04/2019).</li>
-<li>Hearing-impaired Children Caring Volunteer (05/2018, 11/2018).</li>
-<li>Blood Donor (11/2018).</li>
-</ul>
-
-                                </div>
-
-                                
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-        </div>
-    </div>
-</section>
-
-
-<section id="workexperiencewide" class="py-5">
-    <div class="container">
-        <h3 class="text-center">Work Experience</h3>
-        <div class="row justify-content-center py-5">
-            
-            
-            <div class="col-12 p-0">
-                <div class="row row align-items-center justify-content-center m-1 mb-4">
-                    
-
-                    <div class="col-md-9">
-                        <div class="card">
-                            <div class="card-body">
-                                <div class="float-end">
-                                    <small></small>
-                                </div>
-                                <h5 class="card-title">Software Engineer Intern  @Cisco</h5>
-
-                                
-                                <div class="py-1">
-                                    
-                                    <i>
-                                        <small>Tech Stacks: C Language · eBPF · Linux kernel · Git</small>
-                                    </i> 
-                                </div>
-                                
-                                
-                                
-                                Cisco Secure Workload Team, San Jose, CA, US (06/2023 - 09/2023)
-                                
-
-                                
-                                <div class="py-1 workexperiencewide-content">
-                                    <ul>
-<li>Responsible for network data packet flow capture and analysis, and agent development and deployment.</li>
-</ul>
-                                </div>
-
-                                
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="col-12 p-0">
-                <div class="row row align-items-center justify-content-center m-1 mb-4">
-                    
-
-                    <div class="col-md-9">
-                        <div class="card">
-                            <div class="card-body">
-                                <div class="float-end">
-                                    <small></small>
-                                </div>
-                                <h5 class="card-title">Software Engineer @TP-Link</h5>
-
-                                
-                                <div class="py-1">
-                                    
-                                    <i>
-                                        <small>Tech Stacks: C Language · Lua Language · LuCI · Shell · Linux kernel · Embedded System · OpenWrt OS · Git</small>
-                                    </i> 
-                                </div>
-                                
-                                
-                                
-                                International Router Team, Shenzhen, China (07/2021 - 07/2022)
-                                
-
-                                
-                                <div class="py-1 workexperiencewide-content">
-                                    <ul>
-<li>Developed backend logic for <em>“Parental Control”</em> and <em>“Real-time Speed Test”</em> support for <a href="https://www.tp-link.com/us/home-networking/wifi-router/archer-axe300/"><em>Router Archer AXE300</em></a> <strong>(Estimated annual sales: 120,000)</strong> using <em>Lua and LuCI framework in OpenWrt OS</em>.</li>
-<li><em>“Parental Control”</em> includes Wi-Fi password checking, website filter &amp; blocking, bedtime setting, and Internet statistics display; <em>“Real-time Speed Test”</em> provides the dynamic data display of the speed test.</li>
-<li>Reduced CPU utilization by 6.7% when the <em>“Parental Control”</em> function is unused by managing the start/stop of relative processes utilizing <em>Shell Script</em>.</li>
-</ul>
-                                </div>
-
-                                
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="col-12 p-0">
-                <div class="row row align-items-center justify-content-center m-1 mb-4">
-                    
-
-                    <div class="col-md-9">
-                        <div class="card">
-                            <div class="card-body">
-                                <div class="float-end">
-                                    <small></small>
-                                </div>
-                                <h5 class="card-title">Software Engineer Intern @SAP</h5>
-
-                                
-                                <div class="py-1">
-                                    
-                                    <i>
-                                        <small>Tech Stacks: Java · JavaScript · Java Vert.x · HTML/CSS · JUnit · Node.js · SAPUI5 · SAP HANA · Git</small>
-                                    </i> 
-                                </div>
-                                
-                                
-                                
-                                “SAP for Me” Team, Shanghai, China (11/2020 - 05/2021)
-                                
-
-                                
-                                <div class="py-1 workexperiencewide-content">
-                                    <ul>
-<li><strong>Contributed to the <a href="https://me.sap.com/">“SAP for Me” System</a></strong>:
-<ul>
-<li>Contributed to both backend and frontend of the “SAP for Me” System from end to end, anover-arching customer portal used by around <strong>425,000 customers in over 180 countries</strong>.</li>
-<li><strong>Backend:</strong> Obtained backend data from SAP HANA Database using <em>SQL-like language</em> - <em>SAP ABAP</em>.</li>
-<li><strong>Backend:</strong> Designed and implemented the data and code interface with the frontend using <em>Java and Java Vert.x</em>.</li>
-<li><strong>Frontend:</strong> Implemented WebUI (e.g. <a href="https://try-me.sap.com/dashboard/systemsprovisioning/availability">Cloud Availability Webpage</a>, <a href="https://try-me.sap.com/dashboard/systemsprovisioning/provisioning">SystemProvision Webpage</a>) using <em>JavaScript, HTML/CSS, and SAPUI5 frontend framework</em>.</li>
-<li><strong>Testing:</strong> Designed and completed unit tests of each function logic using <em>Java and JUnit framework</em>.</li>
-</ul>
-</li>
-</ul>
-                                </div>
-
-                                
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="col-12 p-0">
-                <div class="row row align-items-center justify-content-center m-1 mb-4">
-                    
-
-                    <div class="col-md-9">
-                        <div class="card">
-                            <div class="card-body">
-                                <div class="float-end">
-                                    <small></small>
-                                </div>
-                                <h5 class="card-title">Software Engineer Intern @Amazon</h5>
-
-                                
-                                <div class="py-1">
-                                    
-                                    <i>
-                                        <small>Tech Stacks: Python · PyTorch · CUDA · AWS EC2 &amp; S3 · Git</small>
-                                    </i> 
-                                </div>
-                                
-                                
-                                
-                                Amazon AWS AI Team, Shanghai, China (05/2020 - 11/2020)
-                                
-
-                                
-                                <div class="py-1 workexperiencewide-content">
-                                    <ul>
-<li><strong>Enriched <a href="https://github.com/facebookresearch/detectron2">Detectron2</a></strong>:
-<ul>
-<li>Implemented new models <em>(FCN, DeeplabV3)</em> for <em>Detectron2</em>, an open-source framework for computer vision in deep learning <strong>having 18,500 users</strong>, by using its APIs in <em>Python and PyTorch framework</em>.</li>
-<li>Implemented the dataloader of <em>ADE20K Dataset</em> for <em>Detectron2</em>.</li>
-</ul>
-</li>
-<li><strong>Built BigDetection</strong>:
-<ul>
-<li>Generated a large-scale dataset leveraging data from three public datasets <em>(COCO, Open Image V6, Pascal VOC)</em> by utilizing <em>WordNet</em> model to implement the label mapping in <em>Python</em>.</li>
-</ul>
-</li>
-</ul>
-                                </div>
-
-                                
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-        </div>
-    </div>
-</section>
-
-
-<section id="projectwide" class="py-5">
-    <div class="container">
-        <h3 class="text-center">Publications</h3>
-        <div class="row justify-content-center py-5">
-            
-            
-            <div class="col-12 p-0">
-                <div class="row row align-items-center justify-content-center m-1 mb-4">
-                    
-
-                    <div class="col-md-9">
-                        <div class="card">
-                            <div class="card-body">
-                                <div class="float-end">
-                                    <small></small>
-                                </div>
-                                <h5 class="card-title">DASGIL: Domain adaptation for semantic and geometric-aware image-based localization</h5>
-
-                                
-                                <div class="py-1">
-                                    
-                                    <i>
-                                        <small>Hu Hanjiang, Zhijian Qiao, Ming Cheng, Zhe Liu, and Hesheng Wang. IEEE Transactions on Image Processing 30 (2020): 1342-1353.</small>
-                                    </i> 
-                                </div>
-                                
-                                
-                                
-                                <a href="https://irmv.sjtu.edu.cn/" target="_blank">
-                                    <h6>
-                                    Intelligent Robotics and Machine Vision Lab, Shanghai Jiao Tong University
-                                    </h6>
-                                </a>
-                                
-
-                                
-                                <div class="py-1 projectwide-content">
-                                    <ul>
-<li>This work has been published on <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83">IEEE Transactions on Image Processing, Impact Factor: 11.041</a></li>
-<li>We proposed a novel architecture, <em>DASGIL</em>, to implement the multi-scale representation for place recognition in robotic systems.
-Explore more about our work through <a href="https://arxiv.org/pdf/2010.00573.pdf">Paper Link</a>.</li>
-<li><strong>My contributions</strong>:
-<ul>
-<li><strong>Architecture Design.</strong>
-My original ideas: <em>DASGIL’s Feature Extractor, “Multi-layer GAN” structure, “Multi-scale” Reconstruction Loss Function</em>, etc.</li>
-<li><strong>Code Implementation.</strong>
-I used <em>PyTorch</em> to implement <em>DASGIL’s Feature Extractor, Feature Decoder</em>, dataloader, and the training and testing procedure on two public datasets: <em>the Extended CMU Seasons Dataset and Oxford RobotCar Dataset</em>.</li>
-</ul>
-</li>
-</ul>
-                                </div>
-
-                                
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-        </div>
-    </div>
-</section>
-
-
-<section id="projects" class="py-5">
-    <div class="container">
-        <h3 class="text-center">Projects</h3>
-        <div class="row justify-content-center px-3 px-md-5">
-            
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="UDP Support For Linux RPS: Receive Packet Steering">
-                    <div class="card-head">
-                        <img class="card-img-top" src="/images/projects/rps.png" alt="UDP Support For Linux RPS: Receive Packet Steering">
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">C Language</span>
-                            
-                            <span class="badge badge-secondary">Linux Kernel</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">UDP Support For Linux RPS: Receive Packet Steering</h5>
-                        
-                        <div class="projects-content">
-                            <em>Operating System Project</em></p>
-<ul>
-<li>Designed a two-level Hashmap structure to calculate the CPU ID for each group of UDP data, enabling different groups of data to be processed by different CPUs.</li>
-<li>Managed memory space usage by applying a “memory space reuse mechanism” based on linked lists using APIs in Linux kernel.</li>
-<li>Improved CPU utilization rate by <strong>12.4%</strong> when processing UDP data during the Linux RPS packet receiving process.</li>
-</ul>
-                        </div>
-                    </div>
-                    
-                </div>
-            </div>
-            
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="Yalnix OS Kernel">
-                    <div class="card-head">
-                        <img class="card-img-top" src="/images/projects/yalnix.jpeg" alt="Yalnix OS Kernel">
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">C Language</span>
-                            
-                            <span class="badge badge-secondary">Linux Kernel</span>
-                            
-                            <span class="badge badge-secondary">GDB Debugger</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">Yalnix OS Kernel</h5>
-                        
-                        <div class="projects-content">
-                            <p><em>Operating System Project</em></p>
-<p>Implemented the kernel of <em>Yalnix</em> OS, including:</p>
-<ul>
-<li><strong>System Bootloader:</strong> kernel start, idle process, load program</li>
-<li><strong>Memory Management:</strong> userland/kernel pagetable, virtual memory enabling</li>
-<li><strong>Basic Syscalls:</strong> fork, exec, exit, wait, getpid, brk, delay</li>
-<li><strong>Synchronization:</strong> locks, condition variables, semaphores</li>
-<li><strong>Interrupt/Trap Handler:</strong> clock handler, memory handler, syscall handler</li>
-<li><strong>I/O:</strong> terminal read/write</li>
-<li><strong>Other Functionality:</strong> pipe, process switching, Round-Robin Scheduling</li>
-</ul>
-
-                        </div>
-                    </div>
-                    
-                </div>
-            </div>
-            
-            <div class="col-lg-4 col-md-6 my-3">
-                <div class="card my-3 h-100" title="Solving Delivery Problems With Multi-robot Systems">
-                    <div class="card-head">
-                        <img class="card-img-top" src="/images/projects/demo.png" alt="Solving Delivery Problems With Multi-robot Systems">
-                    </div>
-                    <div class="card-body bg-transparent p-3">
-                        <div class="pb-2 bg-transparent">
-                            
-                            <span class="badge badge-secondary">Python</span>
-                            
-                            <span class="badge badge-secondary">C&#43;&#43;</span>
-                            
-                            <span class="badge badge-secondary">ROS</span>
-                            
-                        </div>
-                        <h5 class="card-title bg-transparent mt-1">Solving Delivery Problems With Multi-robot Systems</h5>
-                        
-                        <div class="projects-content">
-                            <em>Multi-robot System Project</em></p>
-<ul>
-<li>Encoded <em>Delivery Problems</em>: problem representation, input/output.</li>
-<li>Used C++ to implement Genetic Algorithm as the solution.</li>
-<li>Finished several comparative experiments and tested in ROS simulation environment.</li>
-<li>Finished the final report.</li>
-<li>Links:
-<ul>
-<li><a href="https://gitlab.com/wmdcstdio/multirobot-allocation/-/tree/main"><em><u>Here is the code link.</u></em></a></li>
-<li><a href="https://drive.google.com/file/d/1d2kyDFU5CSVT-YjODVmMSsvDkUGqtSRO/view?usp=sharing"><em><u>Here is the paper link.</u></em></a></li>
-<li><a href="https://drive.google.com/file/d/1SARgiQKNuTpCXcoCel_osuWaj_1mJcVs/view?usp=sharing"><em><u>Here is the video demo link.</u></em></a></li>
-</ul>
-</li>
-</ul>
-                        </div>
-                    </div>
-                    
-                </div>
-            </div>
-            
-            
-        </div>
-    </div>
-</section>
-
-<section id="achievements" class="py-5">
-    <div class="container">
-        <h3 class="text-center">Honors And Awards</h3>
-        <div class="px-0 px-md-5 px-lg-5">
-            <div class="row justify-content-center px-3 px-md-5 px-lg-5">
-                
-                
-                <div class="col-lg-4 col-md-6 my-3">
-                    <div class="card my-3 h-100 p-3" title="Dartmouth Highest-level Excellence Scholarship">
-                        <div class="card-body bg-transparent">
-                            <h5 class="card-title bg-transparent">Dartmouth Highest-level Excellence Scholarship</h5>
-                            <div class="card-text secondary-font">
-                                I&#39;m the ONLY student receiving the Highest-level Merit-based Scholarship for my master‘s study at Dartmouth ($141,000 in total, 95% of tuition fee is covered)
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                
-                
-                <div class="col-lg-4 col-md-6 my-3">
-                    <div class="card my-3 h-100 p-3" title="Chun-Tsung Scholar">
-                        <div class="card-body bg-transparent">
-                            <h5 class="card-title bg-transparent">Chun-Tsung Scholar</h5>
-                            <div class="card-text secondary-font">
-                                Entitled by Nobel Laureate Dr. Tsung-Dao Lee for my excellent performance in computer vision research.
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                
-                
-                <div class="col-lg-4 col-md-6 my-3">
-                    <div class="card my-3 h-100 p-3" title="Shanghai Jiao Tong University Excellence Scholarship 2018, 2019, 2020">
-                        <div class="card-body bg-transparent">
-                            <h5 class="card-title bg-transparent">Shanghai Jiao Tong University Excellence Scholarship 2018, 2019, 2020</h5>
-                            <div class="card-text secondary-font">
-                                One of the topmost scholarships in SJTU.
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                
-                
-                <div class="col-lg-4 col-md-6 my-3">
-                    <div class="card my-3 h-100 p-3" title="Hongyi Overseas Excellence Scholarship">
-                        <div class="card-body bg-transparent">
-                            <h5 class="card-title bg-transparent">Hongyi Overseas Excellence Scholarship</h5>
-                            <div class="card-text secondary-font">
-                                Top 1% scholarship in SJTU (CNY: 25,000)
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                
-                
-                <div class="col-lg-4 col-md-6 my-3">
-                    <div class="card my-3 h-100 p-3" title="Honorable Mention, MCM/ICM">
-                        <div class="card-body bg-transparent">
-                            <h5 class="card-title bg-transparent">Honorable Mention, MCM/ICM</h5>
-                            <div class="card-text secondary-font">
-                                Top 17% in the world.
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                
-                
-                <div class="col-lg-4 col-md-6 my-3">
-                    <div class="card my-3 h-100 p-3" title="Second Prize in RoboMaster Competition">
-                        <div class="card-body bg-transparent">
-                            <h5 class="card-title bg-transparent">Second Prize in RoboMaster Competition</h5>
-                            <div class="card-text secondary-font">
-                                Top 8 among all candidates in SJTU.
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="contact" class="py-5">
-    <div class="container">
-        <h3 class="text-center">Contact Me</h3>
-        <div class="px-0 px-md-5 px-lg-5">
-            <div class="row justify-content-center px-md-5">
-                <div class="col-md-8 py-3">
-                    <div class="text-center">
-                        Please feel free to contact me through email.
-                    </div>
-                    
-                    <div class="text-center pt-3">
-                        <a href="mailto:mcheng991129@gmail.com" class="btn">
-                            Mail Me
-                        </a>
-                    </div>
-                    
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-  </div><footer>
-    <div class="container py-3" id="recent-posts">
-    
-</div><div class="text-center pt-2">
-    
-    
-    <span class="px-1">
-        <a href="https://www.linkedin.com/in/mingcheng1129/" aria-label="linkedin">
-            <svg xmlns="http://www.w3.org/2000/svg" width='2.4em' height='2.4em' fill="#fff" aria-label="LinkedIn"
-                viewBox="0 0 512 512">
-                <rect width="512" height="512" fill="#0077b5" rx="15%" />
-                <circle cx="142" cy="138" r="37" />
-                <path stroke="#fff" stroke-width="66" d="M244 194v198M142 194v198" />
-                <path d="M276 282c0-20 13-40 36-40 24 0 33 18 33 45v105h66V279c0-61-32-89-76-89-34 0-51 19-59 32" />
+  </header>
+  <main id="main">
+    <section id="about" class="hero" aria-labelledby="name">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="place"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Seattle, WA<time id="seattle-time" hidden></time></div>
+          <h1 id="name"><span>Ming Cheng</span>
+            <svg class="lettering" aria-hidden="true" focusable="false" viewBox="0 -10 1000 265">
+              <defs>
+                <linearGradient id="champagne" gradientUnits="userSpaceOnUse" x1="20" y1="45" x2="980" y2="180">
+                  <stop stop-color="var(--gold-start)"/>
+                  <stop offset=".52" stop-color="var(--gold-mid)"/>
+                  <stop offset="1" stop-color="var(--gold-end)"/>
+                </linearGradient>
+              </defs>
+              <g fill="url(#champagne)">
+                <path d="M40.36 145.4 42.57 38.93 48.35 39.37 46.1 145.4Q45.88 156.9 50.41 162.83Q54.94 168.76 64.72 168.76Q65.3 168.76 65.3 170.08Q65.3 171.4 64.72 171.4Q59.88 171.4 54.78 171.18Q49.67 170.96 43.38 170.96Q37.01 170.96 31.63 171.18Q26.25 171.4 21.58 171.4Q21 171.4 21 170.08Q21 168.76 21.58 168.76Q30.68 168.76 35.41 162.83Q40.14 156.9 40.36 145.4ZM195.47 168.76Q195.99 168.76 195.99 170.08Q195.99 171.4 195.47 171.4Q189.91 171.4 182.95 171.18Q175.98 170.96 168.32 170.96Q160.68 170.96 154.15 171.18Q147.62 171.4 142.32 171.4Q141.74 171.4 141.74 170.08Q141.74 168.76 142.32 168.76Q152.91 168.76 155.97 165.9Q159.03 163.04 158.45 153.58L153.81 51.72L163.17 37.76L106.46 169.86Q106.24 170.74 104.77 170.74Q103.3 170.74 102.86 169.86L44.16 52.13Q36.3 36.51 23.12 36.51Q22.54 36.51 22.54 35.19Q22.54 33.87 23.12 33.87Q27.23 33.87 31.78 34.09Q36.33 34.31 39.43 34.31Q44.14 34.31 47.79 34.09Q51.45 33.87 53.44 33.87Q56.53 33.87 58.22 35.98Q59.91 38.1 63.57 45.31L113.28 144.09L104.31 159.83L156.82 39.37Q158.06 36.54 159.66 35.2Q161.26 33.87 163.43 33.87Q165.2 33.87 167.54 34.09Q169.87 34.31 173.01 34.31Q179.54 34.31 183.94 34.09Q188.34 33.87 192.84 33.87Q193.42 33.87 193.42 35.19Q193.42 36.51 192.84 36.51Q182.47 36.51 177.61 40.14Q172.75 43.77 173.1 52.74L177.96 153.58Q178.32 159.96 179.61 163.26Q180.91 166.56 184.55 167.66Q188.19 168.76 195.47 168.76ZM204.7 171.4Q204.12 171.4 204.12 170.08Q204.12 168.76 204.7 168.76Q212.36 168.76 214.91 165.7Q217.46 162.63 217.46 153.58V113.34Q217.46 105.82 215.99 102.33Q214.51 98.83 210.6 98.83Q208.89 98.83 206.63 99.53Q204.37 100.24 201.53 101.59Q200.65 101.81 200.1 100.53Q199.55 99.26 200.29 98.95L231.23 84.56Q231.76 84.34 231.98 84.34Q232.83 84.34 233.71 85.19Q234.6 86.03 234.6 86.83Q234.6 89.05 234.38 95.51Q234.16 101.96 234.16 112.98V153.58Q234.16 162.63 236.69 165.7Q239.22 168.76 246.98 168.76Q247.64 168.76 247.64 170.08Q247.64 171.4 246.98 171.4Q242.83 171.4 237.37 171.18Q231.9 170.96 225.77 170.96Q219.86 170.96 214.4 171.18Q208.93 171.4 204.7 171.4ZM224.55 60.69Q219.15 60.69 216.03 57.68Q212.91 54.67 212.91 49.22Q212.91 44.18 216.03 41.23Q219.15 38.29 224.55 38.29Q229.86 38.29 232.74 41.23Q235.62 44.18 235.62 49.22Q235.62 60.69 224.55 60.69ZM315.77 171.4Q315.11 171.4 315.11 170.08Q315.11 168.76 315.77 168.76Q323.44 168.76 325.95 165.7Q328.45 162.63 328.45 153.58V119.94Q328.45 107.46 323.86 101.57Q319.28 95.68 309.44 95.68Q302.16 95.68 294.55 99.83Q286.94 103.98 281.91 111.22L280.9 108.58Q289.62 96.56 299.21 90.15Q308.81 83.73 319.58 83.73Q331.82 83.73 338.49 90.97Q345.16 98.21 345.16 110.9V153.58Q345.16 162.63 347.69 165.7Q350.22 168.76 357.97 168.76Q358.63 168.76 358.63 170.08Q358.63 171.4 357.97 171.4Q353.82 171.4 348.35 171.18Q342.89 170.96 336.85 170.96Q330.94 170.96 325.43 171.18Q319.92 171.4 315.77 171.4ZM256.58 171.4Q255.92 171.4 255.92 170.08Q255.92 168.76 256.58 168.76Q264.25 168.76 266.75 165.7Q269.26 162.63 269.26 153.58V111.19Q269.26 104.11 267.63 100.84Q266.01 97.56 262.01 97.56Q259.95 97.56 257.14 98.37Q254.33 99.19 250.77 100.73Q249.89 101.08 249.41 99.85Q248.93 98.61 249.54 98.31L277.75 84.7Q278.73 84.34 279.12 84.34Q281.2 84.34 283.58 89.33Q285.96 94.31 285.96 103.71V153.58Q285.96 162.63 288.49 165.7Q291.02 168.76 298.77 168.76Q299.43 168.76 299.43 170.08Q299.43 171.4 298.77 171.4Q294.63 171.4 289.16 171.18Q283.69 170.96 277.65 170.96Q271.74 170.96 266.23 171.18Q260.72 171.4 256.58 171.4ZM395.9 233.29Q380.64 233.29 371.5 226.35Q362.37 219.42 362.37 208.63Q362.37 199.89 369.37 191.16Q376.38 182.43 392.12 173.06L394.4 175.65Q389.98 178.08 386.39 181.21Q382.8 184.33 380.75 188.66Q378.7 192.98 378.7 199.13Q378.7 207.93 382.44 214Q386.17 220.07 392.59 223.24Q399.02 226.41 407.16 226.41Q420.11 226.41 428.26 218.95Q436.42 211.48 436.42 198.62Q436.42 189.05 432.04 184.96Q427.67 180.86 420.01 179.87Q412.36 178.88 402.2 178.88Q393.71 178.75 385.93 177.77Q378.15 176.8 373.24 173.3Q368.33 169.79 368.33 162.26Q368.33 154.64 373.43 148.18Q378.52 141.73 388.88 135.58L391.03 137.24Q386.2 140.65 384 144.01Q381.8 147.37 381.8 151.73Q381.8 157.22 385.04 159.86Q388.29 162.5 394.87 163.3Q401.46 164.11 411.38 164.24Q417.84 164.24 424.7 164.66Q431.55 165.09 437.58 167.12Q443.61 169.15 447.34 173.91Q451.07 178.66 451.07 187.33Q451.07 196.62 446.63 204.88Q442.18 213.14 434.48 219.53Q426.78 225.92 416.79 229.61Q406.79 233.29 395.9 233.29ZM400.92 142.13Q390.35 142.13 382.78 137.94Q375.21 133.76 371.11 127.06Q367.01 120.37 367.01 112.93Q367.01 104.2 372.23 97.91Q377.45 91.62 385.9 88.27Q394.35 84.92 403.91 84.92Q414.8 84.92 422.29 88.85Q429.78 92.77 433.74 99.11Q437.7 105.44 437.7 112.76Q437.7 121.24 432.63 127.84Q427.56 134.45 419.2 138.29Q410.84 142.13 400.92 142.13ZM405.96 138.51Q411.63 138.51 415.75 133.9Q419.86 129.28 419.86 118.25Q419.86 108.46 416.59 101.93Q413.31 95.4 408.2 92.04Q403.08 88.67 397.58 88.67Q391.37 88.67 388 93.2Q384.63 97.73 384.63 107.01Q384.63 116.9 387.85 123.95Q391.06 131 395.95 134.75Q400.83 138.51 405.96 138.51ZM422.48 102.01 422.75 94.8Q429.71 89.89 436.29 87.16Q442.88 84.43 450.85 84.43Q451.7 84.43 452.03 86.1Q452.36 87.78 452.36 90Q452.36 92.74 451.6 96.01Q450.85 99.29 449.97 98.71Q446.94 97.38 442.93 96.3Q438.92 95.23 434.45 95.23Q431.72 95.23 429.24 95.6Q426.75 95.97 424.06 96.9L422.48 102.01Z"/>
+                <path d="M565.87 174.13Q546.72 174.13 534.62 167.64Q522.51 161.15 516.4 150.5Q510.28 139.84 508.89 127.17Q507.51 114.49 509.71 102Q512.7 85.58 520.64 72.55Q528.59 59.52 539.95 50.35Q551.3 41.17 564.59 36.31Q577.88 31.44 591.48 31.44Q600.5 31.44 609.64 33.4Q618.77 35.36 623.83 38.53Q625.37 39.5 625.59 40.38Q625.81 41.26 625.59 43.68L622.77 70.62Q622.69 71.37 621.59 71.37Q620.49 71.37 620.35 70.62Q617.67 53.72 607.7 45.29Q597.73 36.86 582.81 36.86Q569.39 36.86 558.37 43.97Q547.35 51.07 540.02 64.12Q532.69 77.17 529.88 95.26Q527.42 110.58 528.95 124.17Q530.49 137.77 535.42 148.16Q540.35 158.55 548.42 164.49Q556.5 170.43 567.19 170.43Q578.9 170.43 590.6 162.29Q602.31 154.15 613.49 137.16Q614.06 136.37 615.1 136.87Q616.13 137.38 615.82 137.91L609.62 162.42Q608.87 165.15 608.25 166.1Q607.64 167.04 605.66 167.57Q594.92 171.14 584.64 172.63Q574.36 174.13 565.87 174.13ZM635.36 173.16Q631.71 173.16 630.43 172.7Q629.15 172.24 629.15 171.58Q629.15 170.78 630.36 165.81Q631.57 160.84 632.45 155.12L654.02 38.45Q655.69 29.3 652.67 27.18Q649.66 25.07 640.11 29.73Q639.23 30.04 638.75 28.72Q638.26 27.4 639.14 27.18L670.44 11.86Q671.46 11.42 672.34 12.3Q673.22 13.18 673 13.62L645.05 169.29Q644.21 173.16 635.36 173.16ZM691.83 173.38Q685.36 173.38 683.62 168.19Q681.88 162.99 683.95 151.82L690.33 116.83Q692.48 105.3 690.7 99.71Q688.92 94.12 683.33 94.12Q676.73 94.12 669.43 102.84Q662.12 111.55 655.7 128.34Q649.28 145.13 645.05 169.29L641.7 169.07Q646.19 143.14 653.87 123.93Q661.55 104.72 671.52 94.16Q681.49 83.6 692.54 83.6Q701.87 83.6 705.26 90.51Q708.65 97.42 706.01 112.65L698.74 151.82Q697.64 158.24 698.63 160.81Q699.62 163.39 701.96 163.39Q704.47 163.39 707.76 160.88Q711.06 158.37 715.11 154.46Q715.86 153.58 716.81 154.46Q717.75 155.34 716.87 156.22Q709.87 164.36 703.98 168.87Q698.08 173.38 691.83 173.38ZM753.84 174.04Q741.6 174.04 734.67 167.79Q727.74 161.54 725.65 151.64Q723.56 141.74 725.63 130.69Q727.21 122.28 731.79 113.86Q736.37 105.43 743.28 98.63Q750.19 91.83 758.9 87.71Q767.62 83.6 777.52 83.6Q786.02 83.6 790.22 86.72Q794.42 89.85 793.72 95.48Q792.89 100.94 787.74 106Q782.59 111.06 774.25 115.11Q765.9 119.16 755.67 122.04Q745.44 124.93 734.7 126.12L735.14 123.25Q751.37 120.83 762.42 115.31Q773.47 109.79 775.27 100.1Q776.5 94.74 773.8 92.14Q771.09 89.54 766.87 89.54Q760.67 89.54 755.85 94.09Q751.03 98.65 747.8 106.35Q744.56 114.05 743.02 123.43Q741 135.18 742.67 144.64Q744.34 154.1 749.85 159.76Q755.34 165.41 764.54 165.41Q769.25 165.41 774.82 163.87Q780.38 162.33 785.49 158.41Q786.02 157.97 786.79 158.86Q787.56 159.74 787.03 160.26Q778.67 167.79 770.24 170.92Q761.81 174.04 753.84 174.04ZM867.43 173.38Q860.96 173.38 859.22 168.19Q857.48 162.99 859.55 151.82L865.93 116.83Q870.42 94.12 858.94 94.12Q852.34 94.12 845.03 102.84Q837.73 111.55 831.3 128.34Q824.88 145.13 820.65 169.29L817.31 169.07Q821.8 143.14 829.43 123.93Q837.07 104.72 847.08 94.16Q857.09 83.6 868.14 83.6Q877.47 83.6 880.95 90.51Q884.43 97.42 881.61 112.65L874.35 151.82Q873.25 158.24 874.28 160.81Q875.32 163.39 877.65 163.39Q880.07 163.39 883.37 160.88Q886.67 158.37 890.72 154.46Q891.38 153.58 892.3 154.46Q893.22 155.34 892.48 156.22Q885.48 164.36 879.58 168.87Q873.68 173.38 867.43 173.38ZM810.97 173.16Q807.31 173.16 806.03 172.7Q804.76 172.24 804.76 171.58Q804.76 170.78 805.97 165.81Q807.18 160.84 808.06 155.12L817.08 106.04Q819.15 94.21 813.6 94.21Q811.23 94.21 807.64 96.58Q804.06 98.96 799.61 103.63Q798.95 104.51 798.03 103.52Q797.1 102.53 797.85 101.73Q805.51 92.71 811.85 88.59Q818.19 84.48 824.08 84.48Q830.34 84.48 832.14 89.34Q833.95 94.2 832.01 104.46L820.65 169.29Q819.82 173.16 810.97 173.16ZM915.98 233.24Q904.09 233.24 896.19 229.65Q888.29 226.06 884.73 220.17Q881.16 214.27 882.44 207.45Q884.46 197.77 894.69 190.22Q904.93 182.67 918.66 175.36L920.2 177.12Q915.63 179.89 910.94 183.37Q906.26 186.85 902.85 191.23Q899.44 195.61 898.47 201.77Q897.5 208.94 900.94 214.58Q904.37 220.21 911.14 223.49Q917.92 226.77 926.85 226.77Q938.38 226.77 943.75 221.61Q949.11 216.47 949.29 209.91Q949.51 203.84 946.1 199.5Q942.68 195.17 937.25 191.89Q931.81 188.61 925.9 185.79Q919.98 182.98 914.83 179.94Q909.68 176.9 906.88 173.21Q904.09 169.51 905.1 164.5Q906.2 159.26 911.02 154.48Q915.84 149.7 922.8 144.33L924.69 145.96Q922.45 147.11 920.71 149.72Q918.97 152.34 918.67 155.11Q918.01 159.87 921.26 163.25Q924.52 166.64 929.98 169.55Q935.44 172.45 941.62 175.47Q947.8 178.48 953.13 182.2Q958.45 185.92 961.45 191.07Q964.44 196.22 963.38 203.53Q962.28 212.07 955.5 218.76Q948.72 225.45 938.4 229.34Q928.08 233.24 915.98 233.24ZM925.66 149.83Q916.77 149.83 911.18 145.26Q905.59 140.68 903.65 133.31Q901.72 125.94 903.43 117.27Q905.19 107.89 910.71 100.7Q916.24 93.5 924.23 89.32Q932.22 85.14 941.2 85.14Q950.44 85.14 955.94 89.61Q961.44 94.07 963.34 101.33Q965.23 108.6 963.38 117.27Q961.4 127.3 955.52 134.56Q949.65 141.82 941.77 145.83Q933.89 149.83 925.66 149.83ZM931.29 145.35Q936.93 145.35 941.7 138.83Q946.47 132.31 947.92 121.27Q948.85 114.58 948.08 107.23Q947.31 99.88 944.34 94.64Q941.37 89.41 935.83 89.41Q930.11 89.41 925.23 96.36Q920.34 103.32 918.98 113.71Q917.84 121.94 918.96 129.2Q920.08 136.46 923.33 140.9Q926.59 145.35 931.29 145.35ZM949.47 95.26 949.25 93.72Q955.85 89.5 963.73 87.01Q971.61 84.52 977.77 84.52Q978.87 84.52 978.98 86.63Q979.09 88.75 978.54 91.32Q977.99 93.9 977.33 95.73Q976.67 97.55 976.01 97.11Q970.82 93.9 963.33 93.28Q955.85 92.66 949.47 95.26Z"/>
+              </g>
             </svg>
-        </a>
-    </span>
-    
-
-    
-    <span class="px-1">
-        <a href="https://github.com/MingCheng991129" aria-label="github">
-            <svg xmlns="http://www.w3.org/2000/svg" width="2.7em" height="2.7em" viewBox="0 0 1792 1792">
-                <path
-                    d="M522 1352q-8 9-20-3-13-11-4-19 8-9 20 3 12 11 4 19zm-42-61q9 12 0 19-8 6-17-7t0-18q9-7 17 6zm-61-60q-5 7-13 2-10-5-7-12 3-5 13-2 10 5 7 12zm31 34q-6 7-16-3-9-11-2-16 6-6 16 3 9 11 2 16zm129 112q-4 12-19 6-17-4-13-15t19-7q16 5 13 16zm63 5q0 11-16 11-17 2-17-11 0-11 16-11 17-2 17 11zm58-10q2 10-14 14t-18-8 14-15q16-2 18 9zm964-956v960q0 119-84.5 203.5t-203.5 84.5h-224q-16 0-24.5-1t-19.5-5-16-14.5-5-27.5v-239q0-97-52-142 57-6 102.5-18t94-39 81-66.5 53-105 20.5-150.5q0-121-79-206 37-91-8-204-28-9-81 11t-92 44l-38 24q-93-26-192-26t-192 26q-16-11-42.5-27t-83.5-38.5-86-13.5q-44 113-7 204-79 85-79 206 0 85 20.5 150t52.5 105 80.5 67 94 39 102.5 18q-40 36-49 103-21 10-45 15t-57 5-65.5-21.5-55.5-62.5q-19-32-48.5-52t-49.5-24l-20-3q-21 0-29 4.5t-5 11.5 9 14 13 12l7 5q22 10 43.5 38t31.5 51l10 23q13 38 44 61.5t67 30 69.5 7 55.5-3.5l23-4q0 38 .5 103t.5 68q0 22-11 33.5t-22 13-33 1.5h-224q-119 0-203.5-84.5t-84.5-203.5v-960q0-119 84.5-203.5t203.5-84.5h960q119 0 203.5 84.5t84.5 203.5z" />
-
-                <metadata>
-                    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-                        xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:dc="http://purl.org/dc/elements/1.1/">
-                        <rdf:Description about="https://iconscout.com/legal#licenses"
-                            dc:title="Github, Online, Project, Hosting, Square"
-                            dc:description="Github, Online, Project, Hosting, Square" dc:publisher="Iconscout"
-                            dc:date="2016-12-14" dc:format="image/svg+xml" dc:language="en">
-                            <dc:creator>
-                                <rdf:Bag>
-                                    <rdf:li>Font Awesome</rdf:li>
-                                </rdf:Bag>
-                            </dc:creator>
-                        </rdf:Description>
-                    </rdf:RDF>
-                </metadata>
-            </svg>
-        </a>
-    </span>
-    
-
-    
-    <a href="https://www.instagram.com/leo_cheng1129/" aria-label="instagram">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48px" height="48px">
-            <radialGradient id="yOrnnhliCrdS2gy~4tD8ma" cx="19.38" cy="42.035" r="44.899"
-                gradientUnits="userSpaceOnUse">
-                <stop offset="0" stop-color="#fd5" />
-                <stop offset=".328" stop-color="#ff543f" />
-                <stop offset=".348" stop-color="#fc5245" />
-                <stop offset=".504" stop-color="#e64771" />
-                <stop offset=".643" stop-color="#d53e91" />
-                <stop offset=".761" stop-color="#cc39a4" />
-                <stop offset=".841" stop-color="#c837ab" />
-            </radialGradient>
-            <path fill="url(#yOrnnhliCrdS2gy~4tD8ma)"
-                d="M34.017,41.99l-20,0.019c-4.4,0.004-8.003-3.592-8.008-7.992l-0.019-20	c-0.004-4.4,3.592-8.003,7.992-8.008l20-0.019c4.4-0.004,8.003,3.592,8.008,7.992l0.019,20	C42.014,38.383,38.417,41.986,34.017,41.99z" />
-            <radialGradient id="yOrnnhliCrdS2gy~4tD8mb" cx="11.786" cy="5.54" r="29.813"
-                gradientTransform="matrix(1 0 0 .6663 0 1.849)" gradientUnits="userSpaceOnUse">
-                <stop offset="0" stop-color="#4168c9" />
-                <stop offset=".999" stop-color="#4168c9" stop-opacity="0" />
-            </radialGradient>
-            <path fill="url(#yOrnnhliCrdS2gy~4tD8mb)"
-                d="M34.017,41.99l-20,0.019c-4.4,0.004-8.003-3.592-8.008-7.992l-0.019-20	c-0.004-4.4,3.592-8.003,7.992-8.008l20-0.019c4.4-0.004,8.003,3.592,8.008,7.992l0.019,20	C42.014,38.383,38.417,41.986,34.017,41.99z" />
-            <path fill="#fff"
-                d="M24,31c-3.859,0-7-3.14-7-7s3.141-7,7-7s7,3.14,7,7S27.859,31,24,31z M24,19c-2.757,0-5,2.243-5,5	s2.243,5,5,5s5-2.243,5-5S26.757,19,24,19z" />
-            <circle cx="31.5" cy="16.5" r="1.5" fill="#fff" />
-            <path fill="#fff"
-                d="M30,37H18c-3.859,0-7-3.14-7-7V18c0-3.86,3.141-7,7-7h12c3.859,0,7,3.14,7,7v12	C37,33.86,33.859,37,30,37z M18,13c-2.757,0-5,2.243-5,5v12c0,2.757,2.243,5,5,5h12c2.757,0,5-2.243,5-5V18c0-2.757-2.243-5-5-5H18z" />
-        </svg>
-    </a>
-    
-</div><div class="container py-4">
-    <div class="row justify-content-center">
-        <div class="col-md-4 text-center">
-            
-            
-            <div class="text-secondary">
-                Created By Ming Cheng
-                
-            </div>
+          </h1>
+          <p class="role"><span>Software Engineer at</span> <span class="employer"><img alt="Google" width="544" height="184" src="assets/google.png"></span></p>
+          <p class="lead">I build distributed systems for Google Cloud infrastructure. Previously, I worked on backend development and computer networks at Cisco. I earned my BEng in Automation at Shanghai Jiao Tong University and my MS in Computer Science at Dartmouth College on a <em>Full Merit Scholarship</em>.</p>
+          <div class="social">
+            <a class="primary" href="mailto:mcheng991129@gmail.com"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Email me</a>
+            <a href="https://www.linkedin.com/in/mingcheng1129/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+          </div>
         </div>
+        <div class="scene"><img class="night" fetchpriority="low" width="1774" height="887" src="assets/seattle-night.webp" alt="Watercolor of Seattle at night, with a crescent moon above Mount Rainier and city lights on Elliott Bay."><img class="day" width="1774" height="887" fetchpriority="high" src="assets/seattle.webp" alt="Watercolor of Seattle, with the Space Needle, Mount Rainier and a ferry on Elliott Bay."></div>
+      </div>
+    </section>
+    <div class="wrap content">
+      <section class="chapter experience" id="experience" aria-labelledby="experience-title">
+        <span id="workexperiencewide" class="alias"></span>
+        <div class="section-head">
+          <h2 id="experience-title">Experience</h2>
+          <button class="text-control" type="button" id="toggle-jobs" hidden><svg class="icon" aria-hidden="true"><use href="#layers"/></svg><span>Expand all</span></button>
+        </div>
+        <div class="jobs">
+          <details class="job">
+            <summary>
+              <span class="emblem google"><img alt="" width="56" height="56" src="assets/google-g.png"></span>
+              <span class="job-name"><strong>Google</strong><span class="subtitle">Software Engineer<span class="team">Google Cloud Infrastructure</span></span></span>
+              <span class="job-meta"><span>Oct 2025 – Present</span><span>Seattle, WA</span></span>
+              <span class="plus" aria-hidden="true"></span>
+            </summary>
+            <div class="note"><p>I work on Google Cloud infrastructure products. I develop backend features, write tests and deploy new releases.</p><p class="stack"><span>C++</span> · <span>Java</span> · <span>Backend Development</span> · <span>Distributed Systems</span> · <span>Cloud Infrastructure</span> · <span>Security</span></p></div>
+          </details>
+          <details class="job">
+            <summary>
+              <span class="emblem cisco"><img alt="" width="56" height="56" src="assets/cisco.jpeg"></span>
+              <span class="job-name"><strong>Cisco</strong><span class="subtitle">Software Engineer<span class="team">Cisco Secure Workload</span></span></span>
+              <span class="job-meta"><span>May 2024 – Oct 2025</span><span>San Jose, CA</span></span>
+              <span class="plus" aria-hidden="true"></span>
+            </summary>
+            <div class="note"><p>I developed and deployed the <a href="https://www.cisco.com/site/us/en/products/security/secure-workload/index.html" target="_blank" rel="noopener noreferrer">Cisco Secure Workload</a> agent on Ubuntu, Debian, Red Hat Enterprise Linux, IBM AIX and Oracle Solaris. I used eBPF to capture packets and analyze network flows across multiple distributions. I also built features to collect and analyze process and user information. I wrote integration tests and validated deployments in Docker and Kubernetes environments.</p><p class="stack"><span>C/C++</span> · <span>Multithreading</span> · <span>Linux Kernel</span> · <span>eBPF</span> · <span>Operating Systems</span> · <span>Computer Networks</span> · <span>Docker</span> · <span>Kubernetes</span></p></div>
+          </details>
+          <details class="job">
+            <summary>
+              <span class="emblem cisco"><img alt="" width="56" height="56" src="assets/cisco.jpeg"></span>
+              <span class="job-name"><strong>Cisco</strong><span class="subtitle">Software Engineer Intern<span class="team">Cisco Secure Workload</span></span></span>
+              <span class="job-meta"><span>Jun 2023 – Sep 2023</span><span>San Jose, CA</span></span>
+              <span class="plus" aria-hidden="true"></span>
+            </summary>
+            <div class="note"><p>I helped build and deploy the <a href="https://www.cisco.com/site/us/en/products/security/secure-workload/index.html" target="_blank" rel="noopener noreferrer">Cisco Secure Workload</a> agent. I used eBPF to capture packets and analyzed the resulting network flows. My work also included collecting and analyzing process and user information, testing agent features and validating deployments in Docker and Kubernetes environments.</p><p class="stack"><span>C/C++</span> · <span>Multithreading</span> · <span>Linux Kernel</span> · <span>eBPF</span> · <span>Operating Systems</span> · <span>Computer Networks</span> · <span>Docker</span> · <span>Kubernetes</span></p></div>
+          </details>
+          <details class="job">
+            <summary>
+              <span class="emblem sap"><img alt="" width="56" height="56" src="assets/sap.jpeg"></span>
+              <span class="job-name"><strong>SAP</strong><span class="subtitle">Software Engineer Intern<span class="team">SAP For Me</span></span></span>
+              <span class="job-meta"><span>Nov 2020 – May 2021</span><span>Shanghai, China</span></span>
+              <span class="plus" aria-hidden="true"></span>
+            </summary>
+            <div class="note"><p>I built the cloud availability and system provisioning pages for SAP For Me, SAP’s customer portal. I wrote SAP HANA queries, developed Java services, implemented the user interface and added unit tests.</p><p class="stack"><span>Java</span> · <span>Vert.x</span> · <span>JavaScript</span> · <span>SAPUI5</span> · <span>JUnit</span></p></div>
+          </details>
+          <details class="job">
+            <summary>
+              <span class="emblem amazon"><img alt="" width="56" height="56" src="assets/amazon.jpeg"></span>
+              <span class="job-name"><strong>Amazon</strong><span class="subtitle">Software Engineer Intern<span class="team">AWS AI</span></span></span>
+              <span class="job-meta"><span>May 2020 – Nov 2020</span><span>Shanghai, China</span></span>
+              <span class="plus" aria-hidden="true"></span>
+            </summary>
+            <div class="note"><p>I implemented FCN and DeepLabV3 segmentation models and an ADE20K data loader for Detectron2. I also used WordNet to reconcile labels across COCO, Open Images and PASCAL VOC for BigDetection.</p><p class="stack">Python · PyTorch · CUDA · AWS</p></div>
+          </details>
+        </div>
+      </section>
+
+      <section class="chapter" id="education" aria-labelledby="education-title">
+        <div class="section-head"><h2 id="education-title">Education</h2></div>
+        <div class="schools">
+          <article class="school">
+            <img alt="" src="assets/dartmouth.jpeg" width="52" height="52" loading="lazy">
+            <div>
+              <p class="dates">2022 – 2024</p>
+              <h3><a href="https://web.cs.dartmouth.edu/" target="_blank" rel="noopener noreferrer">Dartmouth College</a></h3>
+              <p class="degree">MS in Computer Science</p>
+              <p>I was the <strong class="sole"><em><u>sole</u></em></strong> recipient of the program’s Full Merit Scholarship. I also served three terms as a teaching assistant for Machine Learning (COSC 74).</p>
+            </div>
+          </article>
+          <article class="school">
+            <img alt="" src="assets/sjtu.jpeg" width="52" height="52" loading="lazy">
+            <div>
+              <p class="dates">2017 – 2021</p>
+              <h3><a href="https://english.seiee.sjtu.edu.cn/english/index.htm" target="_blank" rel="noopener noreferrer">Shanghai Jiao Tong University</a></h3>
+              <p class="degree">BEng in Automation</p>
+              <p>I majored in Automation and pursued the AI Track at the School of Electronic Information and Electrical Engineering (SEIEE). I received the university’s Excellence Scholarship in 2018, 2019 and 2020.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="chapter" id="research" aria-labelledby="research-title">
+        <span id="projectwide" class="alias"></span>
+        <div class="section-head"><h2 id="research-title">Selected research</h2></div>
+        <article class="paper-row">
+          <div class="venue"><span>2026</span>EMNLP Findings</div>
+          <div class="paper-info">
+            <h3><a href="https://aclanthology.org/2026.findings-emnlp.1300/" target="_blank" rel="noopener noreferrer">When Linguistic and Internal Confidence Diverge in Large Language Models</a></h3>
+            <p class="authors">Hefan Zhang, Bingquan Zhang, <strong>Ming Cheng</strong>, Saeed Hassanpour, Weicheng Ma, Soroush Vosoughi</p>
+            <p>Across 30 language models, we found that how confident a model sounds often differs from the uncertainty in its predictions.</p>
+            <div class="references">
+              <a href="https://aclanthology.org/2026.findings-emnlp.1300/" target="_blank" rel="noopener noreferrer" aria-label="Read the LLM confidence paper"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+              <button type="button" class="copy-bib" aria-label="Copy BibTeX for LLM confidence" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Copy BibTeX</span></button>
+              <pre hidden>@inproceedings{zhang-etal-2026-linguistic,
+  title = "When Linguistic and Internal Confidence Diverge in Large Language Models",
+  author = "Zhang, Hefan  and
+  Zhang, Bingquan  and
+  Cheng, Ming  and
+  Hassanpour, Saeed  and
+  Ma, Weicheng  and
+  Vosoughi, Soroush",
+  editor = "Lee, Hung-Yi  and
+  Dev, Sunipa  and
+  Li, Jessy  and
+  Elliott, Desmond",
+  booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
+  month = oct,
+  year = "2026",
+  address = "Budapest, Hungary",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2026.findings-emnlp.1300/",
+  doi = "10.18653/2026.findings-emnlp.1300",
+  pages = "27492--27517"
+}</pre>
+            </div>
+          </div>
+        </article>
+        <article class="paper-row">
+          <div class="venue"><span>2026</span>ACL Findings</div>
+          <div class="paper-info">
+            <h3><a href="https://aclanthology.org/2026.findings-acl.69/" target="_blank" rel="noopener noreferrer">Music Audio-Visual Question Answering Requires Specialized Multimodal Designs</a></h3>
+            <p class="authors">Wenhao You, Xingjian Diao, Wenjun Huang, Chunhui Zhang, Keyi Kong, Weiyi Wu, Chiyu Ma, Zhongyu Ouyang, Tingxuan Wu, <strong>Ming Cheng</strong>, Soroush Vosoughi, Jiang Gui</p>
+            <p>We examined how models connect sound, movement and timing to answer questions about musical performances, and which design choices improve their answers.</p>
+            <div class="references">
+              <a href="https://aclanthology.org/2026.findings-acl.69/" target="_blank" rel="noopener noreferrer" aria-label="Read the Music AVQA survey paper"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+              <button type="button" class="copy-bib" aria-label="Copy BibTeX for Music AVQA survey" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Copy BibTeX</span></button>
+              <pre hidden>@inproceedings{you-etal-2026-music,
+  title = "Music Audio-Visual Question Answering Requires Specialized Multimodal Designs",
+  author = "You, Wenhao  and
+  Diao, Xingjian  and
+  Huang, Wenjun  and
+  Zhang, Chunhui  and
+  Kong, Keyi  and
+  Wu, Weiyi  and
+  Ma, Chiyu  and
+  Ouyang, Zhongyu  and
+  Wu, Tingxuan  and
+  Cheng, Ming  and
+  Vosoughi, Soroush  and
+  Gui, Jiang",
+  editor = "Liakata, Maria  and
+  Moreira, Viviane P.  and
+  Zhang, Jiajun  and
+  Jurgens, David",
+  booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {ACL} 2026",
+  month = jul,
+  year = "2026",
+  address = "San Diego, California, United States",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2026.findings-acl.69/",
+  doi = "10.18653/v1/2026.findings-acl.69",
+  pages = "1392--1426"
+}</pre>
+            </div>
+          </div>
+        </article>
+        <article class="paper-row">
+          <div class="venue"><span>2025</span>EMNLP</div>
+          <div class="paper-info">
+            <h3><a href="https://aclanthology.org/2025.emnlp-main.54/" target="_blank" rel="noopener noreferrer">ProtoVQA: An Adaptable Prototypical Framework for Explainable Fine-Grained Visual Question Answering</a></h3>
+            <p class="authors">Xingjian Diao, Weiyi Wu, Keyi Kong, Peijun Qing, Xinwen Xu, <strong>Ming Cheng</strong>, Soroush Vosoughi, Jiang Gui</p>
+            <p>ProtoVQA highlights the image regions that support each answer. We also measure how closely those regions match the visual evidence for the question.</p>
+            <div class="references">
+              <a href="https://aclanthology.org/2025.emnlp-main.54/" target="_blank" rel="noopener noreferrer" aria-label="Read the ProtoVQA paper"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+              <button type="button" class="copy-bib" aria-label="Copy BibTeX for ProtoVQA" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Copy BibTeX</span></button>
+              <pre hidden>@inproceedings{diao-etal-2025-protovqa,
+  title = "{P}roto{VQA}: An Adaptable Prototypical Framework for Explainable Fine-Grained Visual Question Answering",
+  author = "Diao, Xingjian  and
+  Wu, Weiyi  and
+  Kong, Keyi  and
+  Qing, Peijun  and
+  Xu, Xinwen  and
+  Cheng, Ming  and
+  Vosoughi, Soroush  and
+  Gui, Jiang",
+  editor = "Christodoulopoulos, Christos  and
+  Chakraborty, Tanmoy  and
+  Rose, Carolyn  and
+  Peng, Violet",
+  booktitle = "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+  month = nov,
+  year = "2025",
+  address = "Suzhou, China",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2025.emnlp-main.54/",
+  doi = "10.18653/v1/2025.emnlp-main.54",
+  pages = "1040--1057"
+}</pre>
+            </div>
+          </div>
+        </article>
+        <article class="paper-row">
+          <div class="venue"><span>2025</span>ACL</div>
+          <div class="paper-info">
+            <h3><a href="https://aclanthology.org/2025.acl-short.12/" target="_blank" rel="noopener noreferrer">Learning Sparsity for Effective and Efficient Music Performance Question Answering</a></h3>
+            <p class="authors">Xingjian Diao, Tianzhen Yang, Chunhui Zhang, Weiyi Wu, <strong>Ming Cheng</strong>, Jiang Gui</p>
+            <p>Sparsify identifies the audio and video cues that matter most to a question, reducing the data needed to analyze a musical performance.</p>
+            <div class="references">
+              <a href="https://aclanthology.org/2025.acl-short.12/" target="_blank" rel="noopener noreferrer" aria-label="Read the Sparsify paper"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+              <button type="button" class="copy-bib" aria-label="Copy BibTeX for Sparsify" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Copy BibTeX</span></button>
+              <pre hidden>@inproceedings{diao-etal-2025-learning,
+  title = "Learning Sparsity for Effective and Efficient Music Performance Question Answering",
+  author = "Diao, Xingjian  and
+  Yang, Tianzhen  and
+  Zhang, Chunhui  and
+  Wu, Weiyi  and
+  Cheng, Ming  and
+  Gui, Jiang",
+  editor = "Che, Wanxiang  and
+  Nabende, Joyce  and
+  Shutova, Ekaterina  and
+  Pilehvar, Mohammad Taher",
+  booktitle = "Proceedings of the 63rd Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 2: Short Papers)",
+  month = jul,
+  year = "2025",
+  address = "Vienna, Austria",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2025.acl-short.12/",
+  doi = "10.18653/v1/2025.acl-short.12",
+  pages = "136--146"
+}</pre>
+            </div>
+          </div>
+        </article>
+        <article class="paper-row">
+          <div class="venue"><span>2025</span>ICLR</div>
+          <div class="paper-info">
+            <h3><a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/bf11e0bb868b6735afcdb35ff39ea831-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">GS-CPR: Efficient Camera Pose Refinement via 3D Gaussian Splatting</a></h3>
+            <p class="authors">Changkun Liu, Shuai Chen, Yash Bhalgat, Siyan Hu, <strong>Ming Cheng</strong>, Zirui Wang, Victor Prisacariu, Tristan Braud</p>
+            <p>GS-CPR refines a camera’s estimated position and orientation by matching a single photo to a view rendered from a 3D Gaussian scene.</p>
+            <div class="references">
+              <a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/bf11e0bb868b6735afcdb35ff39ea831-Abstract-Conference.html" target="_blank" rel="noopener noreferrer" aria-label="Read the GS-CPR paper"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+              <button type="button" class="copy-bib" aria-label="Copy BibTeX for GS-CPR" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Copy BibTeX</span></button>
+              <pre hidden>@inproceedings{liu2025gscpr,
+  title = "{GS-CPR}: Efficient Camera Pose Refinement via {3D} Gaussian Splatting",
+  author = "Liu, Changkun and Chen, Shuai and Bhalgat, Yash and Hu, Siyan and Cheng, Ming and Wang, Zirui and Prisacariu, Victor and Braud, Tristan",
+  booktitle = "The Thirteenth International Conference on Learning Representations",
+  year = "2025",
+  url = "https://proceedings.iclr.cc/paper_files/paper/2025/hash/bf11e0bb868b6735afcdb35ff39ea831-Abstract-Conference.html"
+}</pre>
+            </div>
+          </div>
+        </article>
+        <article class="paper-row">
+          <div class="venue"><span>2025</span>NAACL Findings</div>
+          <div class="paper-info">
+            <h3><a href="https://aclanthology.org/2025.findings-naacl.189/" target="_blank" rel="noopener noreferrer">Temporal Working Memory: Query-Guided Segment Refinement for Enhanced Multimodal Understanding</a></h3>
+            <p class="authors">Xingjian Diao, Chunhui Zhang, Weiyi Wu, Zhongyu Ouyang, Peijun Qing, <strong>Ming Cheng</strong>, Soroush Vosoughi, Jiang Gui</p>
+            <p>Our temporal memory module uses the question to decide which moments to keep as a model processes a long audio or video sequence.</p>
+            <div class="references">
+              <a href="https://aclanthology.org/2025.findings-naacl.189/" target="_blank" rel="noopener noreferrer" aria-label="Read the Temporal Working Memory paper"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+              <button type="button" class="copy-bib" aria-label="Copy BibTeX for Temporal Working Memory" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Copy BibTeX</span></button>
+              <pre hidden>@inproceedings{diao-etal-2025-temporal,
+  title = "Temporal Working Memory: Query-Guided Segment Refinement for Enhanced Multimodal Understanding",
+  author = "Diao, Xingjian  and
+  Zhang, Chunhui  and
+  Wu, Weiyi  and
+  Ouyang, Zhongyu  and
+  Qing, Peijun  and
+  Cheng, Ming  and
+  Vosoughi, Soroush  and
+  Gui, Jiang",
+  editor = "Chiruzzo, Luis  and
+  Ritter, Alan  and
+  Wang, Lu",
+  booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {NAACL} 2025",
+  month = apr,
+  year = "2025",
+  address = "Albuquerque, New Mexico",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2025.findings-naacl.189/",
+  doi = "10.18653/v1/2025.findings-naacl.189",
+  pages = "3393--3409"
+}</pre>
+            </div>
+          </div>
+        </article>
+        <article class="paper-row">
+          <div class="venue"><span>2025</span>WACV</div>
+          <div class="paper-info">
+            <h3><a href="https://openaccess.thecvf.com/content/WACV2025/html/Diao_FT2TF_First-Person_Statement_Text-To-Talking_Face_Generation_WACV_2025_paper.html" target="_blank" rel="noopener noreferrer">FT2TF: First-Person Statement Text-To-Talking Face Generation</a></h3>
+            <p class="authors">Xingjian Diao, <strong>Ming Cheng</strong>, Wayner Barrios, SouYoung Jin</p>
+            <p>Our model animates a speaker’s face from reference frames and a written statement, without requiring audio at inference time.</p>
+            <div class="references">
+              <a href="https://openaccess.thecvf.com/content/WACV2025/html/Diao_FT2TF_First-Person_Statement_Text-To-Talking_Face_Generation_WACV_2025_paper.html" target="_blank" rel="noopener noreferrer" aria-label="Read the FT2TF paper"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+              <button type="button" class="copy-bib" aria-label="Copy BibTeX for FT2TF" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Copy BibTeX</span></button>
+              <pre hidden>@inproceedings{diao2025ft2tf,
+  title = {{FT2TF}: First-Person Statement Text-To-Talking Face Generation},
+  author = {Diao, Xingjian and Cheng, Ming and Barrios, Wayner and Jin, SouYoung},
+  booktitle = {Proceedings of the Winter Conference on Applications of Computer Vision (WACV)},
+  pages = {4821--4830},
+  year = {2025}
+}</pre>
+            </div>
+          </div>
+        </article>
+        <article class="paper-row">
+          <div class="venue"><span>2024</span>EMNLP Findings</div>
+          <div class="paper-info">
+            <h3><a href="https://aclanthology.org/2024.findings-emnlp.159/" target="_blank" rel="noopener noreferrer">Learning Musical Representations for Music Performance Question Answering</a></h3>
+            <p class="authors">Xingjian Diao, Chunhui Zhang, Tingxuan Wu, <strong>Ming Cheng</strong>, Zhongyu Ouyang, Weiyi Wu, Jiang Gui</p>
+            <p>We annotated rhythms and sound sources in performance videos to help models connect what they hear with the instruments they see.</p>
+            <div class="references">
+              <a href="https://aclanthology.org/2024.findings-emnlp.159/" target="_blank" rel="noopener noreferrer" aria-label="Read the Musical representations paper"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+              <button type="button" class="copy-bib" aria-label="Copy BibTeX for Musical representations" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Copy BibTeX</span></button>
+              <pre hidden>@inproceedings{diao-etal-2024-learning,
+  title = "Learning Musical Representations for Music Performance Question Answering",
+  author = "Diao, Xingjian  and
+  Zhang, Chunhui  and
+  Wu, Tingxuan  and
+  Cheng, Ming  and
+  Ouyang, Zhongyu  and
+  Wu, Weiyi  and
+  Gui, Jiang",
+  editor = "Al-Onaizan, Yaser  and
+  Bansal, Mohit  and
+  Chen, Yun-Nung",
+  booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2024",
+  month = nov,
+  year = "2024",
+  address = "Miami, Florida, USA",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2024.findings-emnlp.159/",
+  doi = "10.18653/v1/2024.findings-emnlp.159",
+  pages = "2803--2813"
+}</pre>
+            </div>
+          </div>
+        </article>
+        <article class="paper-row">
+          <div class="venue"><span>2021</span>IEEE TIP</div>
+          <div class="paper-info">
+            <h3><a href="https://arxiv.org/abs/2010.00573" target="_blank" rel="noopener noreferrer">DASGIL: Domain Adaptation for Semantic and Geometric-Aware Image-Based Localization</a></h3>
+            <p class="authors">Hanjiang Hu, Zhijian Qiao, <strong>Ming Cheng</strong>, Zhe Liu, Hesheng Wang</p>
+            <p>We combined scene geometry and semantic cues to help robots recognize the same place across seasons and lighting conditions.</p>
+            <div class="references">
+              <a href="https://arxiv.org/abs/2010.00573" target="_blank" rel="noopener noreferrer" aria-label="Read the DASGIL paper"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+              <button type="button" class="copy-bib" aria-label="Copy BibTeX for DASGIL" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Copy BibTeX</span></button>
+              <pre hidden>@article{hu2021dasgil,
+  title = {{DASGIL}: Domain Adaptation for Semantic and Geometric-Aware Image-Based Localization},
+  author = {Hu, Hanjiang and Qiao, Zhijian and Cheng, Ming and Liu, Zhe and Wang, Hesheng},
+  journal = {IEEE Transactions on Image Processing},
+  year = {2021},
+  volume = {30},
+  pages = {1342--1353},
+  doi = {10.1109/TIP.2020.3043875}
+}</pre>
+            </div>
+          </div>
+        </article>
+      </section>
     </div>
-</div></footer><script src="/bootstrap-5/js/bootstrap.bundle.min.js"></script>
-<script>
-    if (document.body.className.includes("dark")) {
-        document.body.classList.remove('dark');
-        localStorage.setItem("pref-theme", 'light');
-    }
-</script>
-
-
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            document.body.classList.add('dark');
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
-
-    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
-    var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
-        return new bootstrap.Tooltip(tooltipTriggerEl)
-    })
-
-</script>
-
-<script>
-    let loadingIcons;
-
-    function loading() {
-        myVar = setTimeout(showPage, 100);
-    }
-
-    function showPage() {
-        try{
-            document.getElementById("loading-icons").style.display = "block";
-        } catch(err) {}
-    }
-</script></body>
-
+  </main>
+  <footer><div class="wrap"><span>© <span id="year">2026</span> Ming Cheng</span><a href="#about">Back to top</a></div></footer>
+  <div id="notice" role="status" aria-live="polite"></div>
+</body>
 </html>
