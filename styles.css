@@ -300,9 +300,11 @@ footer a{font-weight:520;padding:.75rem 0}
    Keep a selectable text heading as well as the outlines. */
 #name{position:relative;width:fit-content;--gold-start:#432a20;--gold-mid:#85502a;--gold-end:#ac651e}
 [data-theme=dark] #name{--gold-start:#fff9e9;--gold-mid:#f6d9ad;--gold-end:#e6a762}
-#name span{color:transparent}
+#name span{color:transparent;-webkit-text-fill-color:transparent}
+#name::selection,#name span::selection{color:transparent;-webkit-text-fill-color:transparent;background:#cce4ff}
+[data-theme=dark] #name::selection,[data-theme=dark] #name span::selection{background:rgb(129 181 236 / .28)}
 #name .lettering{position:absolute;left:-1.05%;top:52%;transform:translateY(-50%);width:104%;height:auto;overflow:visible;display:block;pointer-events:none}
 @media (forced-colors:active),print{
-  #name span{color:var(--name)}
+  #name span{color:var(--name);-webkit-text-fill-color:currentColor}
   #name .lettering{display:none}
 }
